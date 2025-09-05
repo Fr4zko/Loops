@@ -7,3 +7,12 @@ while TempoSobrando > 0 do -- Palavra chave
 end -- Fim do loop
 
 print("O tempo chegou a zero!")
+
+
+
+-- script4
+-- True faz o while ser um loop infinito.
+while true do
+	print("Infinito")
+	task.wait(0.5)
+end
